@@ -1,0 +1,8 @@
+.vscode/*
+
+.sass-cache/
+*.css.map
+
+Thumbs.db
+Desktop.ini
+.DS_Store
